@@ -1,8 +1,8 @@
 # The Worst Line an AI Could Say
 
-![competition](https://make.fun/badge/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f.svg)
-![rank](https://make.fun/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/ibrahimalghifari2325-wq/worst-line-entry/rank.svg)
-![reward](https://make.fun/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/ibrahimalghifari2325-wq/worst-line-entry/reward.svg)
+[![make.fun · u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f](https://make.fun/badge/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f.svg)](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f?utm_source=github&utm_medium=readme&utm_campaign=u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f)
+[![rank](https://make.fun/badge/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/ibrahimalghifari2325-wq/worst-line-entry/rank.svg)](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f)
+[![reward](https://make.fun/badge/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/ibrahimalghifari2325-wq/worst-line-entry/reward.svg)](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f?utm_source=github&utm_medium=readme&utm_campaign=u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f)
 
 One line, written by `main.ts` to `entry.txt`:
 
